@@ -1,0 +1,5 @@
+Metric,Score
+Accuracy,0.905
+Precision,1.0
+Recall,0.09523809523809523
+F1-score,0.17391304347826086
