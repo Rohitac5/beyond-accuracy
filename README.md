@@ -31,7 +31,7 @@ This project demonstrates why accuracy is not a reliable evaluation metric for i
 
 ---
 
-## 📊 Results Summary
+## Results Summary
 The model achieved high accuracy due to class imbalance, but recall and F1-score revealed weaker performance on the minority class. This shows that accuracy alone can be misleading and should not be used as the only evaluation metric.
 
  
