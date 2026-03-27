@@ -1,12 +1,12 @@
 # BEYOND ACCURACY
 # Evaluating Classification Models on Imbalanced Data: Beyond Accuracy
 
-## 📌 Overview
+##  Overview
 This project demonstrates why accuracy is not a reliable evaluation metric for imbalanced classification problems. Using a simple machine learning model, the tutorial explores how alternative metrics such as precision, recall, and F1-score provide a more meaningful understanding of model performance.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 - Understand the limitations of accuracy in imbalanced datasets  
 - Explore evaluation metrics such as precision, recall, and F1-score  
 - Visualise model performance using plots  
@@ -14,7 +14,7 @@ This project demonstrates why accuracy is not a reliable evaluation metric for i
 
 ---
 
-## 🧠 Methodology
+##  Methodology
 - Created an imbalanced dataset using `make_classification`
 - Split data into training and testing sets
 - Trained a Logistic Regression model
